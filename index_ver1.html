@@ -1,0 +1,446 @@
+﻿<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta http-equiv="content-type" content="text/html; charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>いえねこのチェックボックス</title>
+
+<style type="text/css">
+  * {
+    box-sizing: border-box;
+    font-family: sans-serif;
+  }
+
+  body {
+    margin: 0;
+    background: #e6e6e6;
+  }
+
+  .wrapper {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+
+
+  /* ヘッダー */
+  .header {
+    background: #fff;
+    padding: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .header h1 {
+    margin: 0;
+    font-size: 24px;
+  }
+
+  .reset-btn {
+    background: #00a968;
+    color: #fffcc8;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .reset-btn:hover {
+    background: #005D4D;
+    color: #FFE500;
+  }
+
+  /* セクション */
+  .section {
+    background: #fff;
+    margin-bottom: 24px;
+  }
+
+  .section-bar {
+    height: 10px;
+    background: #d7003a;
+  }
+
+  .section-content {
+    padding: 16px;
+    background: #fff;
+  }
+
+  .section-title {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+					  
+  .box {
+    background: #fff;
+  }
+
+  .box-reset-btn {
+    margin-left: 12px;
+    padding: 4px 10px;
+    font-size: 12px;
+    background: #00a968;
+    color: #fffcc8;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .box-reset-btn:hover {
+    background: #005D4D;
+    color: #FFE500;
+  }
+
+  /* グリッド */
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    background: #e6e6e6;
+  }
+					  
+  .grid2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .highlight {
+    background: #fffcc8;
+    padding: 12px;
+    margin-bottom: 12px;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  label {
+    cursor: pointer;
+  }
+
+  input[type="checkbox"] {
+    margin-right: 6px;
+  }
+
+  /* チェック時の文字色 */
+  input[type="checkbox"]:checked + span {
+    color: #bbb;
+  }
+
+  /* スマホ */
+  @media (max-width: 768px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+					   
+  @media (max-width: 768px) {
+    .grid2 {
+      grid-template-columns: 1fr;
+    }
+  }
+
+</style>
+</head>
+<body>
+
+<div class="wrapper">
+
+  <!-- ヘッダー -->
+  <div class="header">
+    <h1 style="color: #77787B">ฅ^•ω•^ฅいえねこ シーズン1</h1>
+    <button class="reset-btn" id="resetBtn">ALLクリア</button>
+  </div>
+
+  <!-- セクション1 -->
+  <div class="grid">
+
+        <!-- 左 -->
+        <div class="section">
+        <div class="box">
+          <div class="section-bar"></div>
+          <div class="section-content">
+          <div class="section-title">
+			<span style="color: #d7003a;">◆日課</span>
+			<button class="box-reset-btn">BOXクリア</button>
+          </div>
+          <div class="highlight">
+            <strong style="color: #F58220; line-height: 2;">＜ギルド日課＞</strong>
+            <ul>
+              <li><label><input type="checkbox"><span>ギルド出席</span></label></li>
+              <li><label><input type="checkbox"><span>ギルド輸送</span></label></li>
+              <li><label><input type="checkbox"><span>活躍度（個人デイリー500で40）</span></label></li>
+            </ul>
+          </div>
+
+          <ul>
+            <li><label><input type="checkbox"><span>神秘ストア</span></label></li>
+            <li><label><input type="checkbox"><span>開拓者の依頼</span></label></li>
+            <li><label><input type="checkbox"><span>フォーカス消化</span></label></li>
+            <li><label><input type="checkbox"><span>不安定な空間</span></label></li>
+            <li><label><input type="checkbox"><span>ネームド討伐</span></label></li>
+            <li><label><input type="checkbox"><span>フィールドボス討伐</span></label></li>
+            <li><label><input type="checkbox"><span>ホーム依頼</span></label></li>
+            <li><label><input type="checkbox"><span>花の世話</span></label></li>
+            <li><label><input type="checkbox"><span>合計友好度</span></label></li>
+            <li><label><input type="checkbox"><span>友情ポイント集め</span></label></li>
+          </ul>
+          </div>
+        </div>
+        </div>
+
+        <!-- 右 -->
+        <div class="section">
+        <div class="box">
+          <div class="section-bar"></div>
+          <div class="section-content">
+          <div class="section-title">
+			<span style="color: #d7003a;">◆週課</span>
+			<button class="box-reset-btn">BOXクリア</button>
+          </div>
+          <div class="highlight">
+            <strong style="color: #F58220; line-height: 2;">＜ギルド週課＞</strong>
+            <ul>
+              <li><label><input type="checkbox"><span>ギルドダンス</span></label></li>
+              <li><label><input type="checkbox"><span>ギルドハント</span></label></li>
+              <li><label><input type="checkbox"><span>ギルド雑貨店</span></label></li>
+            </ul>
+          </div>
+
+          <ul>
+            <li><label><input type="checkbox"><span>クラフトのサブクエ</span></label></li>
+            <li><label><input type="checkbox"><span>開拓者褒賞</span></label></li>
+            <li><label><input type="checkbox"><span>カラフルストア（ローズ・友情・GC・名声）</span></label></li>
+            <li><label><input type="checkbox"><span>シーズンストア</span></label></li>
+            <li><label><input type="checkbox"><span>装備交換</span></label></li>
+            <li><label><input type="checkbox"><span>モジュール交換ショップ</span></label></li>
+            <li><label><input type="checkbox"><span>ロード討伐（ポイント報酬）</span></label></li>
+            <li><label><input type="checkbox"><span>浮島レイド</span></label></li>
+            <li><label><input type="checkbox"><span>補償ショップ</span></label></li>
+            <li><label><input type="checkbox"><span>改鋳石収集（ID周回）</span></label></li>
+          </ul>
+          </div>
+        </div>
+        </div>
+											 
+  </div>
+
+  <!-- セクション2 -->
+  <div class="section">
+    <div class="section-bar"></div>
+    <div class="section-content">
+          <div class="section-title">
+			<span style="color: #d7003a;">◆隔週</span>
+			<button class="box-reset-btn">BOXクリア</button>
+          </div>
+      <ul>
+        <li><label><input type="checkbox"><span>レグディニス遺跡攻略</span></label></li>
+        <li><label><input type="checkbox"><span>レグディニス遺跡報酬受取</span></label></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- セクション3 -->
+  <div class="section">
+    <div class="section-bar"></div>
+    <div class="section-content">
+          <div class="section-title">
+			<span style="color: #d7003a;">◆ルーティン外</span>
+			<button class="box-reset-btn">BOXクリア</button>
+          </div>
+      <div class="grid2">
+        <ul class="box">
+          <li><label><input type="checkbox"><span>サブクエ消化</span></label></li>
+          <li><label><input type="checkbox"><span>期間限定イベント消化</span></label></li>
+          <li><label><input type="checkbox"><span>放置狩り</span></label></li>
+          <li><label><input type="checkbox"><span>試練の道</span></label></li>
+          <li><label><input type="checkbox"><span>釣り</span></label></li>
+          <li><label><input type="checkbox"><span>クラフト素材集め</span></label></li>
+          <li><label><input type="checkbox"><span>不思議な生き物狩り</span></label></li>
+        </ul>
+        <ul class="box">
+          <li><label><input type="checkbox"><span>物語回想</span></label></li>
+          <li><label><input type="checkbox"><span>宝箱回収</span></label></li>
+          <li><label><input type="checkbox"><span>シーズン実績</span></label></li>
+          <li><label><input type="checkbox"><span>ハウジング</span></label></li>
+          <li><label><input type="checkbox"><span>モンスター図鑑埋め</span></label></li>
+          <li><label><input type="checkbox"><span>旅モード</span></label></li>
+          <li><label><input type="checkbox"><span>MAP・ワープ解放</span></label></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<script>
+/* =========================
+   共通ユーティリティ
+========================= */
+const STORAGE_KEY = 'checkboxState_v1';
+
+function loadState() {
+  return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+}
+
+function saveState(state) {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+}
+
+function now() {
+  return new Date();
+}
+
+/* =========================
+   リセット判定
+========================= */
+// 今日のAM5
+function today5am() {
+  const d = new Date();
+  d.setHours(5, 0, 0, 0);
+  return d;
+}
+
+// 今週月曜AM5
+function thisMonday5am() {
+  const d = new Date();
+  const day = d.getDay(); // 0=日
+  const diff = day === 0 ? -6 : 1 - day;
+  d.setDate(d.getDate() + diff);
+  d.setHours(5, 0, 0, 0);
+  return d;
+}
+
+/* =========================
+   チェック状態復元
+========================= */
+function restoreCheckboxes() {
+  const state = loadState();
+
+  document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+    if (!cb.dataset.id) return;
+    const data = state[cb.dataset.id];
+    if (data) {
+      cb.checked = data.checked;
+    }
+  });
+}
+
+/* =========================
+   保存処理
+========================= */
+function storeCheckbox(cb) {
+  const state = loadState();
+  state[cb.dataset.id] = {
+    checked: cb.checked,
+    checkedAt: new Date().toISOString()
+  };
+  saveState(state);
+}
+
+/* =========================
+   自動リセット
+========================= */
+function autoReset() {
+  const state = loadState();
+  let changed = false;
+
+  document.querySelectorAll('.section').forEach(section => {
+    const title = section.querySelector('.section-title span')?.textContent || '';
+    const isDaily = title.includes('日課');
+    const isWeekly = title.includes('週課');
+
+    section.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      const data = state[cb.dataset.id];
+      if (!data || !data.checkedAt) return;
+
+      const checkedTime = new Date(data.checkedAt);
+
+      if (
+        (isDaily && checkedTime < today5am()) ||
+        (isWeekly && checkedTime < thisMonday5am())
+      ) {
+        cb.checked = false;
+        state[cb.dataset.id].checked = false;
+        changed = true;
+      }
+    });
+  });
+
+  if (changed) saveState(state);
+}
+
+/* =========================
+   バー色更新
+========================= */
+function updateBars() {
+  document.querySelectorAll('.section').forEach(section => {
+    const checkboxes = section.querySelectorAll('input[type="checkbox"]');
+    const bar = section.querySelector('.section-bar');
+    if (!checkboxes.length || !bar) return;
+
+    const allChecked = [...checkboxes].every(cb => cb.checked);
+    bar.style.background = allChecked ? '#00a968' : '#d7003a';
+  });
+}
+
+/* =========================
+   初期化
+========================= */
+document.addEventListener('DOMContentLoaded', () => {
+
+  // ID自動付与
+  document.querySelectorAll('input[type="checkbox"]').forEach((cb, i) => {
+    cb.dataset.id = 'cb_' + i;
+  });
+
+  autoReset();
+  restoreCheckboxes();
+  updateBars();
+
+  document.addEventListener('change', e => {
+    if (e.target.type === 'checkbox') {
+      storeCheckbox(e.target);
+      updateBars();
+    }
+  });
+
+  // ALLクリア
+  document.getElementById('resetBtn').addEventListener('click', () => {
+    document.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+      cb.checked = false;
+      storeCheckbox(cb);
+    });
+    updateBars();
+  });
+
+  // BOXクリア
+  document.querySelectorAll('.box-reset-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const section = btn.closest('.section');
+      section.querySelectorAll('input[type="checkbox"]').forEach(cb => {
+        cb.checked = false;
+        storeCheckbox(cb);
+      });
+      updateBars();
+    });
+  });
+});
+</script>
+
+</body>
+</html>
